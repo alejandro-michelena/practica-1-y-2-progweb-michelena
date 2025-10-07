@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es"> 
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Noticias de Hoy</title>
+    </head>
+
+    <body>
+        <!-- Estructura Semántica -->
+        <header>
+            <h1>Fútbol Champán</h1>
+
+            <nav>
+                <a href="practicaAlejandroMichelena.html">Regresar al Noticiero</a>
+            </nav>
+        </header>
+        <hr>
+        <main>
+            <form METHOD="post" action="#">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <ol>
+                        <li>
+                            <label for="nombre">Nombre completo:</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej: Jaime Vasquez" required><br>
+                        </li>
+                        <li>
+                            <label for="correo">Correo Electrónico:</label>
+                            <input type="email" id="correo" name="correo" required>
+                            <br>
+                        </li>
+                        <li>
+                            <label for="telefono">Teléfono:</label>
+                            <input type="tel" id="telefono" name="telefono" required>
+                            <br>
+                        </li>
+                        <li>
+                            <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+                            <input type="date" id="fecha_nacimiento" name="telefono" required>
+                            <br>
+                        </li>
+                        <li>
+                            <label for="edad">Edad:</label>
+                            <input type="number" id="edad" name="edad" min="18" max="100" required>
+                            <br>
+                        </li>
+                        <li>
+                            <label>Consulta:</label>
+                            <label><input type="radio" name="consulta" value="Soporte Tecnico"> Soporte Tecnico</label>
+                            <label><input type="radio" name="consulta" value="Informacion"> Informacion</label>
+                            <label><input type="radio" name="consulta" value="Colaboracion"> Consulta</label>
+                            <label><input type="radio" name="consulta" value="Otro"> Otro</label>
+                            <br>
+                        </li>
+                        <li>
+                            <Label>Intereses</Label>
+                            <Label><input type="checkbox" name="intereses" value="Real Madrid"> Real Madrid</Label>
+                            <Label><input type="checkbox" name="intereses" value="Barcelona"> Barcelona</Label>
+                            <Label><input type="checkbox" name="intereses" value="Manchester United"> Manchester United</Label>
+                            <br>
+                        </li>
+                        <li>
+                            <Label for="archivo">Archivo de Informe Detallado de Jugador</Label>
+                            <input type="file" name="archivo" accept=".pdf">
+                            <br>
+                        </li>
+                        <li>
+                            <Label for="textArea">Observaciones de Jornada:</Label> <br>
+                            <textarea name="mensaje" placeholder="Escriba su Observacion aqui..."></textarea>
+                            <br>
+                        </li>
+                    </ol>
+                    <button type="submit" name="enviarBtn">Enviar Consulta</button>
+                    <button type="reset" name="resetBtn">Limpiar Formulario</button>
+                </fieldset>
+            </form>
+            
+        </main>
+
+        <footer>
+            <h2>"© 2024 Tech News. Todos los derechos reservados."</h2>
+        </footer>
+    </body>
+</html>
